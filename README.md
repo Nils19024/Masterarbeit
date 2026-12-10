@@ -6,7 +6,7 @@ Student: Nils Schmidt
 
 Learn a morphology-agnostic policy that predicts base control given the end effectors' desired trajectories. The main idea has already been studied and proven effective when trained on separate robots [1]. However, with robot manufacturing booming in recent years, it would be valuable to have a base policy that works zero-shot or requires minimal finetuning. The core reasoning is that the general behavior the policy has to learn (driving the base towards the end effector goal and trajectory while avoiding obstacles) is common across robots. What differs is only what each robot can actually reach given its specific kinematic chain (this is the hardest part to learn) and the base shape and size for collision.
 
-![Research concept showing robot morphologies, the morphology encoder, the base policy, and execution](Grafik%20-%20Universelle%20Basissteuerung.png)
+![Research concept showing robot morphologies, the morphology encoder, the base policy, and execution](Universal%20Base%20Control.png)
 
 ## Approach
 
