@@ -21,8 +21,6 @@ Learn a morphology-agnostic policy that predicts base control given the end effe
 
 ## Work plan
 
-[Open the interactive work plan](https://github.com/Nils19024/Masterarbeit/issues/1) to check off completed tasks and track progress.
-
 ### Week 0: Preliminaries and background
 
 - Read the provided related work.
