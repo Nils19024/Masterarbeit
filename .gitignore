@@ -1,1 +1,2 @@
-/robots/*/model.mjb
+/robots/
+__pycache__/

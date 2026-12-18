@@ -1,0 +1,7 @@
+robot: fetch
+drive: diff
+dt: 0.1
+
+commands:
+  diff: [0.5, 0.0]
+  omni: [0.5, 0.2, 0.0]
